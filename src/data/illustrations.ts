@@ -36,4 +36,9 @@ export const sectionIllustrations = {
     alt: 'Véranda d’inspiration gingerbread haïtienne en bois travaillé, chaises à bascule et bougainvilliers ensoleillés',
     caption: 'Image d’illustration — architecture traditionnelle et accueil en Haïti.',
   },
+  communityRain: {
+    src: '/src/assets/images/haiti_children_playing_rain_1798469777373.jpg',
+    alt: 'Trois enfants haïtiens habillés courant et jouant joyeusement sous une pluie tropicale ensoleillée devant des maisons pastel',
+    caption: 'Image d’illustration — moment de joie sous la pluie en Haïti (scène fictive, ne représente pas des bénéficiaires réels).',
+  },
 } satisfies Record<string, SectionIllustration>;

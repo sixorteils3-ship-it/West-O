@@ -317,6 +317,50 @@ export function HomePage({ onNavigate }: HomePageProps) {
         </div>
       </RevealSection>
 
+      {/* Vie communautaire en Haïti (illustration) */}
+      <RevealSection
+        id="vie-communautaire"
+        ariaLabelledBy="vie-communautaire-titre"
+        className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8"
+      >
+        <div className="border-t border-[#dce0da] pt-16">
+          <div className="grid items-center gap-10 lg:grid-cols-12">
+            <div className="space-y-4 lg:col-span-5">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <h2
+                  id="vie-communautaire-titre"
+                  className="font-display text-3xl font-medium tracking-tight text-[#172026]"
+                >
+                  Vie communautaire en Haïti
+                </h2>
+                <SectionShareButton
+                  title="Vie communautaire en Haïti — West-O"
+                  path="/"
+                  anchorId="vie-communautaire"
+                />
+              </div>
+              <p className="text-sm leading-relaxed text-[#4a555e] sm:text-base">
+                Au-delà de la réponse aux urgences et aux catastrophes naturelles, notre engagement
+                s’inscrit dans le quotidien des familles et des communautés haïtiennes, avec le
+                souci constant de préserver la dignité, l’espoir et la joie de vivre.
+              </p>
+              <p className="text-xs leading-relaxed text-[#626e77]">
+                Visuel purement illustratif : aucune identité ni scène de détresse réelle n’est
+                exposée sur ce site.
+              </p>
+            </div>
+            <div className="lg:col-span-7">
+              <IllustrativeFigure
+                src={sectionIllustrations.communityRain.src}
+                alt={sectionIllustrations.communityRain.alt}
+                caption={sectionIllustrations.communityRain.caption}
+                aspectClass="aspect-[4/3]"
+              />
+            </div>
+          </div>
+        </div>
+      </RevealSection>
+
       {/* Actualités facultatives (masquées tant qu'aucun article réel n'existe) */}
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <NewsSection />
