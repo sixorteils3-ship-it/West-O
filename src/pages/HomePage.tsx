@@ -4,6 +4,7 @@ import { getPublishedActions } from '../data/actions';
 import { haitiHeritageGallery, sectionIllustrations } from '../data/illustrations';
 import { getOrganizationDisplayName, organization } from '../data/organization';
 import { ActionCard } from '../components/ActionCard';
+import { FoodSupportIllustrations } from '../components/FoodSupportIllustrations';
 import { IllustrativeFigure, LogoSlot } from '../components/MediaPlaceholder';
 import { NewsSection } from '../components/OptionalSections';
 import { PhotoLightbox } from '../components/PhotoLightbox';
@@ -276,6 +277,11 @@ export function HomePage({ onNavigate }: HomePageProps) {
           </div>
         )}
       </RevealSection>
+
+      {/* Illustrations d'appui alimentaire */}
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <FoodSupportIllustrations path="/" anchorId="appui-alimentaire" />
+      </div>
 
       {/* Engagements éditoriaux */}
       <RevealSection

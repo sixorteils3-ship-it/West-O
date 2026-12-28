@@ -92,3 +92,32 @@ export const haitiHeritageGallery: SectionIllustration[] = [
     caption: 'Image d’illustration — Littoral et cocotiers d’Haïti.',
   },
 ];
+
+/**
+ * Illustrations de préparation et distribution de kits alimentaires en Haïti.
+ * Ces visuels sont fictifs et purement illustratifs : ils ne représentent pas
+ * des distributions documentées de West-O et doivent être remplacés par des
+ * photographies réelles et autorisées dès qu’elles sont disponibles.
+ */
+export const foodDistributionIllustrations: SectionIllustration[] = [
+  {
+    src: '/src/assets/images/haiti_food_kit_packing_1798482501854.jpg',
+    alt: 'Illustration de bénévoles préparant calmement des cartons de riz, pois rouges, huile et pâtes dans une cour ombragée en Haïti',
+    caption: 'Image d’illustration — Préparation organisée de kits alimentaires (scène fictive).',
+  },
+  {
+    src: '/src/assets/images/haiti_food_kit_distribution_table_1798482502236.jpg',
+    alt: 'Illustration d’un point de distribution ordonné sous une bâche dans un quartier modeste en Haïti, avec sacs alimentaires et bidons d’eau',
+    caption: 'Image d’illustration — Point de distribution communautaire sous abri (scène fictive).',
+  },
+  {
+    src: '/src/assets/images/haiti_food_kit_contents_1798482502564.jpg',
+    alt: 'Illustration du contenu type d’un kit alimentaire familial : riz, pois rouges, farine de maïs, huile, pâtes, sel, sucre et bouteilles d’eau',
+    caption: 'Image d’illustration — Exemple de contenu d’un kit alimentaire familial.',
+  },
+  {
+    src: '/src/assets/images/haiti_food_kit_handoff_dignity_1798482503176.jpg',
+    alt: 'Illustration vue de dos d’un bénévole remettant respectueusement un sac alimentaire à un résident dans une cour en Haïti',
+    caption: 'Image d’illustration — Remise respectueuse d’un sac alimentaire (scène fictive).',
+  },
+];

@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { getPublishedActions, templateExampleActions } from '../data/actions';
 import { sectionIllustrations } from '../data/illustrations';
 import { ActionCard } from '../components/ActionCard';
+import { FoodSupportIllustrations } from '../components/FoodSupportIllustrations';
 import { IllustrativeFigure } from '../components/MediaPlaceholder';
 import { NewsSection } from '../components/OptionalSections';
 import { RevealSection, SectionShareButton } from '../components/SectionMotion';
@@ -185,6 +186,8 @@ export function ActionsPage({ onNavigate }: ActionsPageProps) {
           )}
         </RevealSection>
       )}
+
+      <FoodSupportIllustrations path="/actions" anchorId="appui-alimentaire" />
 
       <NewsSection />
     </div>
