@@ -41,4 +41,19 @@ export const sectionIllustrations = {
     alt: 'Trois enfants haïtiens habillés courant et jouant joyeusement sous une pluie tropicale ensoleillée devant des maisons pastel',
     caption: 'Image d’illustration — moment de joie sous la pluie en Haïti (scène fictive, ne représente pas des bénéficiaires réels).',
   },
+  streetTapTap: {
+    src: '/src/assets/images/haiti_tap_tap_street_1798471639601.jpg',
+    alt: 'Camionnette traditionnelle haïtienne peinte (tap-tap) transportant des passagers dans une rue ensoleillée bordée de maisons pastel et de collines',
+    caption: 'Image d’illustration — camionnette (tap-tap) et passagers dans une rue haïtienne.',
+  },
+  streetMotos: {
+    src: '/src/assets/images/haiti_moto_taxi_street_1798471640842.jpg',
+    alt: 'Motos-taxis circulant dans une rue ensoleillée en Haïti devant des commerces pastel et des palmiers',
+    caption: 'Image d’illustration — déplacements quotidiens à moto en Haïti.',
+  },
+  streetVendors: {
+    src: '/src/assets/images/haiti_street_vendors_market_1798471639660.jpg',
+    alt: 'Marchands ambulants haïtiens présentant mangues, plantains, oranges, avocats, chapeaux, tissus et paniers tressés sous des parasols',
+    caption: 'Image d’illustration — marchands ambulants et commerce local dans la rue en Haïti.',
+  },
 } satisfies Record<string, SectionIllustration>;

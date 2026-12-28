@@ -358,6 +358,27 @@ export function HomePage({ onNavigate }: HomePageProps) {
               />
             </div>
           </div>
+
+          <div className="mt-10 grid gap-6 md:grid-cols-3">
+            <IllustrativeFigure
+              src={sectionIllustrations.streetTapTap.src}
+              alt={sectionIllustrations.streetTapTap.alt}
+              caption={sectionIllustrations.streetTapTap.caption}
+              aspectClass="aspect-[4/3]"
+            />
+            <IllustrativeFigure
+              src={sectionIllustrations.streetMotos.src}
+              alt={sectionIllustrations.streetMotos.alt}
+              caption={sectionIllustrations.streetMotos.caption}
+              aspectClass="aspect-[4/3]"
+            />
+            <IllustrativeFigure
+              src={sectionIllustrations.streetVendors.src}
+              alt={sectionIllustrations.streetVendors.alt}
+              caption={sectionIllustrations.streetVendors.caption}
+              aspectClass="aspect-[4/3]"
+            />
+          </div>
         </div>
       </RevealSection>
 
