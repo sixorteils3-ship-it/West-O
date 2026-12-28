@@ -1,0 +1,6 @@
+{
+  "name": "Organisation humanitaire — Gonaïves, Haïti",
+  "description": "Portfolio sobre et vérifiable d'une organisation humanitaire basée à Gonaïves, Haïti, venant en aide aux personnes dans le besoin et aux victimes de catastrophes naturelles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
