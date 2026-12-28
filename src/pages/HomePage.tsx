@@ -1,10 +1,12 @@
-import { ArrowRight, Phone } from 'lucide-react';
+import { useState } from 'react';
+import { ArrowRight, Maximize2, Phone } from 'lucide-react';
 import { getPublishedActions } from '../data/actions';
-import { sectionIllustrations } from '../data/illustrations';
+import { haitiHeritageGallery, sectionIllustrations } from '../data/illustrations';
 import { getOrganizationDisplayName, organization } from '../data/organization';
 import { ActionCard } from '../components/ActionCard';
 import { IllustrativeFigure, LogoSlot } from '../components/MediaPlaceholder';
 import { NewsSection } from '../components/OptionalSections';
+import { PhotoLightbox } from '../components/PhotoLightbox';
 import { RevealSection, SectionShareButton } from '../components/SectionMotion';
 
 interface HomePageProps {
@@ -36,6 +38,14 @@ export function HomePage({ onNavigate }: HomePageProps) {
   const publishedActions = getPublishedActions();
   const displayName = getOrganizationDisplayName();
   const primaryPhone = organization.phones.find((p) => p.href);
+  const [heritageLightboxIndex, setHeritageLightboxIndex] = useState<number | null>(null);
+
+  const heritageLightboxPhotos = haitiHeritageGallery.map((item) => ({
+    src: item.src,
+    alt: item.alt,
+    caption: item.caption,
+    authorized: true,
+  }));
 
   const handleNavClick = (event: React.MouseEvent<HTMLAnchorElement>, path: string) => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -381,6 +391,69 @@ export function HomePage({ onNavigate }: HomePageProps) {
           </div>
         </div>
       </RevealSection>
+
+      {/* Patrimoine et paysages d’Haïti (galerie illustrative agrandissable) */}
+      <RevealSection
+        id="patrimoine-haiti"
+        ariaLabelledBy="patrimoine-haiti-titre"
+        className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8"
+      >
+        <div className="border-t border-[#dce0da] pt-16">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div className="max-w-2xl">
+              <h2
+                id="patrimoine-haiti-titre"
+                className="font-display text-3xl font-medium tracking-tight text-[#172026]"
+              >
+                Patrimoine et paysages d’Haïti
+              </h2>
+              <p className="mt-2 text-sm leading-relaxed text-[#4a555e] sm:text-base">
+                Une sélection visuelle inspirée du nord, de l’Artibonite et du sud du pays :
+                histoire, agriculture, nature et artisanat. Cliquez sur une image pour l’agrandir.
+              </p>
+            </div>
+            <SectionShareButton
+              title="Patrimoine et paysages d’Haïti — West-O"
+              path="/"
+              anchorId="patrimoine-haiti"
+            />
+          </div>
+
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {haitiHeritageGallery.map((item, index) => (
+              <div key={item.src} className="group">
+                <button
+                  type="button"
+                  onClick={() => setHeritageLightboxIndex(index)}
+                  aria-label={`Agrandir : ${item.caption}`}
+                  className="relative block w-full text-left focus-visible:outline-2"
+                >
+                  <IllustrativeFigure
+                    src={item.src}
+                    alt={item.alt}
+                    caption={item.caption}
+                    aspectClass="aspect-[4/3]"
+                    imgClassName={`${item.imgClassName ?? ''} transition-transform duration-300 group-hover:scale-[1.03]`}
+                  />
+                  <span className="pointer-events-none absolute right-3 top-3 inline-flex items-center gap-1 bg-[#172026]/75 px-2 py-1 text-[11px] font-medium text-white opacity-0 transition-opacity duration-200 group-hover:opacity-100 group-focus-visible:opacity-100">
+                    <Maximize2 className="h-3 w-3" aria-hidden="true" />
+                    <span>Agrandir</span>
+                  </span>
+                </button>
+              </div>
+            ))}
+          </div>
+        </div>
+      </RevealSection>
+
+      {heritageLightboxIndex !== null && (
+        <PhotoLightbox
+          photos={heritageLightboxPhotos}
+          currentIndex={heritageLightboxIndex}
+          onClose={() => setHeritageLightboxIndex(null)}
+          onSelectIndex={setHeritageLightboxIndex}
+        />
+      )}
 
       {/* Actualités facultatives (masquées tant qu'aucun article réel n'existe) */}
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">

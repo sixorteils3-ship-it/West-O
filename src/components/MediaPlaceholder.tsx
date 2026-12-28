@@ -119,6 +119,7 @@ interface IllustrativeFigureProps {
   caption?: string;
   aspectClass?: string;
   className?: string;
+  imgClassName?: string;
 }
 
 /**
@@ -130,6 +131,7 @@ export function IllustrativeFigure({
   caption,
   aspectClass = 'aspect-[4/3]',
   className = '',
+  imgClassName = '',
 }: IllustrativeFigureProps) {
   const [hasError, setHasError] = useState(false);
 
@@ -143,7 +145,7 @@ export function IllustrativeFigure({
             loading="lazy"
             referrerPolicy="no-referrer"
             onError={() => setHasError(true)}
-            className="h-full w-full object-cover"
+            className={`h-full w-full object-cover ${imgClassName}`}
           />
         </div>
       ) : (

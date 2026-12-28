@@ -2,6 +2,7 @@ export interface SectionIllustration {
   src: string;
   alt: string;
   caption: string;
+  imgClassName?: string;
 }
 
 /**
@@ -57,3 +58,37 @@ export const sectionIllustrations = {
     caption: 'Image d’illustration — marchands ambulants et commerce local dans la rue en Haïti.',
   },
 } satisfies Record<string, SectionIllustration>;
+
+export const haitiHeritageGallery: SectionIllustration[] = [
+  {
+    src: '/src/assets/images/haiti_citadelle_laferriere_1798472725043.jpg',
+    alt: 'Illustration de la Citadelle Laferrière perchée sur un sommet montagneux brumeux dans le nord d’Haïti au lever du soleil',
+    caption: 'Image d’illustration — Citadelle Laferrière, Nord d’Haïti.',
+  },
+  {
+    src: '/src/assets/images/haiti_artibonite_rice_fields_1798472726768.jpg',
+    alt: 'Illustration de rizières verdoyantes en terrasses dans la vallée de l’Artibonite à l’aube avec palmiers royaux',
+    caption: 'Image d’illustration — Rizières de la vallée de l’Artibonite.',
+    imgClassName: 'scale-[1.04]',
+  },
+  {
+    src: '/src/assets/images/haiti_bassin_bleu_waterfall_1798472726609.jpg',
+    alt: 'Illustration d’une cascade et d’un bassin turquoise entourés de végétation tropicale évoquant Bassin Bleu en Haïti',
+    caption: 'Image d’illustration — Cascade turquoise inspirée de Bassin Bleu.',
+  },
+  {
+    src: '/src/assets/images/haiti_iron_market_architecture_1798472727178.jpg',
+    alt: 'Illustration d’un marché historique en fer forgé rouge et crème inspiré du Marché en Fer en Haïti',
+    caption: 'Image d’illustration — Architecture inspirée du Marché en Fer.',
+  },
+  {
+    src: '/src/assets/images/haiti_metal_art_craft_1798472727316.jpg',
+    alt: 'Illustration d’une sculpture haïtienne en métal découpé à la main inspirée de l’artisanat de Croix-des-Bouquets',
+    caption: 'Image d’illustration — Art du métal découpé, savoir-faire haïtien.',
+  },
+  {
+    src: '/src/assets/images/haiti_haitian_coast_cove_1798472727962.jpg',
+    alt: 'Illustration d’une anse côtière paisible en Haïti bordée de cocotiers et d’une barque sur le sable',
+    caption: 'Image d’illustration — Littoral et cocotiers d’Haïti.',
+  },
+];
